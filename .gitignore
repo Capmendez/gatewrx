@@ -1,0 +1,11 @@
+node_modules
+artifacts
+cache
+recordings
+.env
+.env.local
+.DS_Store
+dist
+build
+coverage
+.next
